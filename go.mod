@@ -3,9 +3,9 @@ module github.com/bsv-blockchain/go-uhrp-storage-server
 go 1.27.4
 
 require (
-	github.com/bsv-blockchain/go-bsv-middleware v0.16.7
-	github.com/bsv-blockchain/go-sdk v1.7.10
-	github.com/bsv-blockchain/go-wallet-toolbox v0.192.3
+	github.com/bsv-blockchain/go-bsv-middleware v0.16.8
+	github.com/bsv-blockchain/go-sdk v1.7.11
+	github.com/bsv-blockchain/go-wallet-toolbox v0.193.1
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/joho/godotenv v1.6.0-pre.4
 	github.com/mrz1836/go-whatsonchain v1.4.0
@@ -78,7 +78,7 @@ require (
 	golang.org/x/xerrors v0.0.0-20240903120638-7835f813f4da // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20261123191846-1e707ab9fbc2 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2 // indirect
-	google.golang.org/grpc v1.86.0-dev // indirect
+	google.golang.org/grpc v1.87.0-dev // indirect
 	google.golang.org/protobuf v1.37.0-rc.1 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 	gorm.io/datatypes v1.2.7 // indirect
