@@ -4,8 +4,8 @@ go 1.27.4
 
 require (
 	github.com/bsv-blockchain/go-bsv-middleware v0.16.9
-	github.com/bsv-blockchain/go-sdk v1.7.12
-	github.com/bsv-blockchain/go-wallet-toolbox v0.194.0
+	github.com/bsv-blockchain/go-sdk v1.7.14
+	github.com/bsv-blockchain/go-wallet-toolbox v0.194.1
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/joho/godotenv v1.6.0-pre.4
 	github.com/mrz1836/go-whatsonchain v1.4.1
@@ -48,7 +48,7 @@ require (
 	github.com/jinzhu/inflection v1.0.0 // indirect
 	github.com/jinzhu/now v1.1.5 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
-	github.com/mattn/go-sqlite3 v1.14.54 // indirect
+	github.com/mattn/go-sqlite3 v1.14.55 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/rogpeppe/go-internal v1.16.0 // indirect
 	github.com/swaggo/files v1.0.1 // indirect
